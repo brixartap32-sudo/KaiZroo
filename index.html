@@ -72,6 +72,11 @@
     .task-actions{display:flex;gap:8px;position:relative;z-index:2;margin-top:15px}
     .task-actions a{display:inline-block;background:transparent;border:1px solid var(--line);color:#dbe8f6;padding:6px 10px;border-radius:8px;font-size:.78rem;position:relative;z-index:2}.task-actions a:hover{border-color:var(--cyan);color:var(--cyan)}
     .task-actions button:hover{border-color:var(--cyan);color:var(--cyan)}
+    .pdf-preview{position:relative;z-index:2;margin-top:16px;border:1px solid rgba(121,224,232,.35);border-radius:12px;overflow:hidden;background:#fff}
+    .pdf-preview iframe{display:block;width:100%;height:560px;border:0;background:#fff}
+    .pdf-note{color:#b9c8d9;font-size:.78rem;margin:8px 0 0}
+    @media(max-width:560px){.pdf-preview iframe{height:440px}}
+
     .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
     .contact-box{padding:25px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.045)}
     .contact-box h3{margin-top:0;color:var(--gold)}
@@ -163,8 +168,13 @@
           </article>
           <article class="task-card">
             <div class="task-number">MIDTERM / 03</div>
-            <h3>Lab Task 3 — StudentGradeMan</h3>
-            <p>Java program using the StudentGradeMan class to calculate the average of three grades, determine the student's remark, display the result, and show student information.</p>
+            <h3>Lab Task 3 — Student Grade Calculator</h3>
+            <p>Java program using methods and Scanner to collect student details, calculate the average of three grades, and display a Passed or Failed remark.</p>
+            <div class="task-actions"><a href="files/LabTask3_StudentGradeMan.pdf" target="_blank" rel="noopener">Open PDF in new tab ↗</a><a href="files/LabTask3_StudentGradeMan.pdf" download>Download PDF ↓</a></div>
+            <div class="pdf-preview">
+              <iframe src="files/LabTask3_StudentGradeMan.pdf#toolbar=1&navpanes=0&view=FitH" title="Lab Task 3 Student Grade Calculator PDF" loading="lazy"></iframe>
+            </div>
+            <p class="pdf-note">PDF preview is displayed here. If the browser does not show the preview, use “Open PDF in new tab” above.</p>
           </article>
         </div><h3 data-save="task">Lab Task 01 — Add title</h3><p data-save="task" class="placeholder">Write a short description of this lab task here.</p><div class="task-actions"></div></article>
           <article class="task-card"><div class="task-number">MIDTERM / 02</div><h3 data-save="task">Lab Task 02 — Add title</h3><p data-save="task" class="placeholder">Write a short description of this lab task here.</p><div class="task-actions"></div></article>
